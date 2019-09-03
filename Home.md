@@ -46,7 +46,7 @@ NeoVM侧链的系统费用分为交易手续费(fee)和合约使用费(gas)。
 
 因为合约的布署和调用都是通过交易完成的，所以交易手续费是一定要支付的。gas是执行合约所需费用，和Neo项目一样，单次执行费用在10gas以下的智能合约是不需要支付gas的。如果单次调用费用超过10gas,则系统会减去10gas的免费额度。
 
-NeoVM侧链的gas费用不同于Neo项目的地方在于我们在Neo收费的基础上减少了10倍。具体额度也可以[点击这里](sub/系统使用费.html)前往查看。
+NeoVM侧链的gas费用不同于Neo项目的地方在于我们在Neo收费的基础上减少了10倍。具体额度也可以[点击这里](https://github.com/ttblack/Elastos.ELA.SideChain.NeoVM/wiki/System-usage-fee)前往查看。
 
 ### 提供合约的系统API
 
