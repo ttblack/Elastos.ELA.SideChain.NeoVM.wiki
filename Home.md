@@ -50,7 +50,7 @@ NeoVM侧链的gas费用不同于Neo项目的地方在于我们在Neo收费的基
 
 ### 提供合约的系统API
 
-在编写合约的时候，会遇到一些访问链上数据或一些工具算法，这些功能也在虚拟机内做了处理。为了方便大家，我们做了统计，[点击这里](sub/NeoVm 合约API.html)前往查看.
+在编写合约的时候，会遇到一些访问链上数据或一些工具算法，这些功能也在虚拟机内做了处理。为了方便大家，我们做了统计，[点击这里](https://github.com/ttblack/Elastos.ELA.SideChain.NeoVM/wiki/Contract-API)前往查看.
 
 ### 关于代币合约
 
