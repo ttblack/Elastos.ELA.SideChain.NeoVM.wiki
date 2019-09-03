@@ -1,4 +1,3 @@
-#NeoVM侧链
 ###介绍
   NeoVM侧链是亦来云项目的一条侧链项目，主要基于亦来云 "Elastos.ELA.SideChain" 为基础开发，本侧链项目除了基本的跨链转账功能外，主要是集成了Neo项目的智能合约虚拟机----NeoVM,所以本侧链的项目名为:Elastos.ELA.SideChain.NeoVM。
 
