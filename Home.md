@@ -38,7 +38,7 @@ const (
 
 在NeoVM侧链中实现了一个RPC方法（invokeScript）进行简单测试。调用方法和参数格式完全和Neo项目的invokeScript方法一样。
 除了这个方法外，我们还提供了其他两个RPC接口，可以测试已经布署过的合约和查看一些操作指令的gas消耗.
-[(点击前往)](sub/SideChain.NeoVM侧链新增RPC接口.html)
+[(点击前往)](https://github.com/ttblack/Elastos.ELA.SideChain.NeoVM/wiki/RPC-Interface)
 
 ### 系统使用费
 
