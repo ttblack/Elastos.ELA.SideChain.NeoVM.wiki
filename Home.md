@@ -54,7 +54,7 @@ NeoVM侧链的gas费用不同于Neo项目的地方在于我们在Neo收费的基
 
 ### 关于代币合约
 
-Neo的智能合约的代币合约标准称为Nep5。在Neo生态中代币合约是应用最多的一个合约，所以我们提供了[合约标准和示例代码](sub/NEP5Token标准说明.html)。
+Neo的智能合约的代币合约标准称为Nep5。在Neo生态中代币合约是应用最多的一个合约，所以我们提供了[合约标准和示例代码](https://github.com/ttblack/Elastos.ELA.SideChain.NeoVM/wiki/Nep5-standard)。
 
 
 
